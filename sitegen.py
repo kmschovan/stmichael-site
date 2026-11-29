@@ -81,7 +81,7 @@ FOOTER_COLS = [
 ]
 
 CHURCH = HARVEST["site"]
-CSS_VERSION = "20261121e"  # bump whenever site.css changes so browsers refetch
+CSS_VERSION = "20261121f"  # bump whenever site.css changes so browsers refetch
 ORDO_URL = "https://ordinariate.net/ordo"
 GIVING_WIX = "https://www.stmichaelsallangels.com/parishioner"
 
