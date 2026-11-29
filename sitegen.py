@@ -911,8 +911,8 @@ P("168-introduction.html", "16:8 — Introduction",
 <div class="cards cards-168">
   <div class="card">
     <h3>One Hour Weekly</h3>
-    <p>One hour of <a href="adoration.html" style="font-weight:600;text-decoration:underline;text-underline-offset:2px;">Eucharistic Adoration</a> each week &mdash; Wednesday evenings at St. Michael's.</p>
-    <span class="more">Wednesday Evenings</span>
+    <p>One hour of <a href="adoration.html" style="font-weight:600;text-decoration:underline;text-underline-offset:2px;">Eucharistic Adoration</a> each week &mdash; Wednesday evenings, or Saturday mornings during confession when midweek won't let you.</p>
+    <span class="more">Wednesdays &middot; Saturdays</span>
   </div>
   <a class="card" href="168.html" style="pointer-events:none;">
     <h3>Twenty Minutes Daily</h3>
