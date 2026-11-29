@@ -1884,6 +1884,7 @@ P("advent-2026.html", "Advent 2026",
   <p>The <strong>16:8 prayer initiative opens Wednesday, December 2</strong> &mdash; the first Wednesday of Advent &mdash; with an opening gathering and blessing of the prayer candles. Bring your candle and begin the year of prayer with us: <a href="168-introduction.html">learn about 16:8</a>.</p>
   <p>The <strong>Solemnity of the Immaculate Conception</strong> falls on Tuesday, December 8 &mdash; Holy Day Mass at 6:30 pm.</p>
   <p><strong>Christmas at Saint Michael's:</strong> Midnight Mass on Friday, December 25 at 12:00 am, and Christmas Day Mass at 10:00 am. This year the Mass takes the place as usual at midnight on the 24th &mdash; plan your arrival with the family for the great Midnight celebration.</p>
+  <p>Adoration is offered on Saturdays during <a href="confession.html">Confession</a> and after Mass on <a href="168-introduction.html">Wednesdays</a>.</p>
   <p>Keep the season day by day: the <a href="daily-readings.html">Daily Mass Readings</a> page follows the Ordo with each day's readings linked to Bible Gateway, and the <a href="order-of-mass.html">Order of the Mass</a> page helps you follow along at Mass. And keep Advent at home &mdash; an Advent wreath on the table, one more candle each Sunday, exactly as our cards above light the way.</p>
 </div>
 
