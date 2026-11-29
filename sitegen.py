@@ -1750,10 +1750,10 @@ P("order-of-mass.html", "Order of the Mass",
 
 
 P("daily-readings.html", "Daily Mass Readings",
-  "The daily Mass readings at Saint Michael & All Angels — today's readings from the Ordinariate Ordo, linked to Bible Gateway (RSVCE).",
+  "The daily Mass readings at Saint Michael & All Angels — today's readings from the Ordinariate Ordo, linked to Bible Gateway (NRSVCE).",
   "Resources", "Daily Mass Readings",
   """<div class="prose">
-  <p class="lead">Each day the Church feeds us from Scripture at Mass. The readings below follow today's Mass in the lectionary of the Personal Ordinariate of the Chair of Saint Peter &mdash; tap any citation to read the passage at Bible Gateway (RSVCE).</p>
+  <p class="lead">Each day the Church feeds us from Scripture at Mass. The readings below follow today's Mass in the lectionary of the Personal Ordinariate of the Chair of Saint Peter &mdash; tap any citation to read the passage at Bible Gateway (NRSVCE).</p>
 </div>
 <div class="prose" id="readings-card">
   <p>Fetching today's readings&hellip;</p>
@@ -1819,7 +1819,7 @@ P("daily-readings.html", "Daily Mass Readings",
       }
       var foot = document.createElement('p');
       foot.style.color = 'var(--muted)'; foot.style.fontSize = '.86rem'; foot.style.marginTop = '14px';
-      foot.textContent = 'Citations open at Bible Gateway in the Revised Standard Version, Catholic Edition.';
+      foot.textContent = 'Citations open at Bible Gateway in the New Revised Standard Version, Catholic Edition.';
       wrap.appendChild(foot);
     })
     .catch(function () {
