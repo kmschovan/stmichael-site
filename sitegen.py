@@ -1880,7 +1880,7 @@ P("advent-2026.html", "Advent 2026",
 
 <div class="prose">
   <h2>Advent at Saint Michael's</h2>
-  <p>Weekday Mass is offered <strong>Wednesdays at 6:30 pm</strong>; the <strong>Saturday Vigil at 6:00 pm</strong> and <strong>Sunday Masses at 8:00 &amp; 10:00 am</strong> carry us through each week of the season. <strong>Confession</strong> is Saturdays from 10:00 &ndash; 11:00 am.</p>
+  <p>Mass is offered <strong>Wednesdays at 6:30 pm</strong>; the <strong>Saturday Vigil at 6:00 pm</strong> and <strong>Sunday Masses at 8:00 &amp; 10:00 am</strong> carry us through each week of the season. <strong>Confession</strong> is Saturdays from 10:00 &ndash; 11:00 am.</p>
   <p>The <strong>16:8 prayer initiative opens Wednesday, December 2</strong> &mdash; the first Wednesday of Advent &mdash; with an opening gathering and blessing of the prayer candles. Bring your candle and begin the year of prayer with us: <a href="168-introduction.html">learn about 16:8</a>.</p>
   <p>The <strong>Solemnity of the Immaculate Conception</strong> falls on Tuesday, December 8 &mdash; Holy Day Mass at 6:30 pm.</p>
   <p><strong>Christmas at Saint Michael's:</strong> Midnight Mass on Friday, December 25 at 12:00 am, and Christmas Day Mass at 10:00 am. This year the Mass takes the place as usual at midnight on the 24th &mdash; plan your arrival with the family for the great Midnight celebration.</p>
