@@ -992,6 +992,7 @@ P("168-progress.html", "16:8 — Progress & Prayer Log",
     </div>
   </div>
   <div class="fund-meter-foot">
+    <p style="margin:0 0 6px;font-weight:600;color:var(--burgundy);"><span id="prayer-week"></span></p>
     <p>Live from the parish prayer log &mdash; updated whenever a parishioner logs time.</p>
     <a class="btn btn-primary" href="https://scheduler.stmichaelsallangels.com/?view=prayer" target="_blank" rel="noopener">Log Your Prayer Time</a>
     <p class="fund-updated" id="prayer-updated">Sign in with your Church Hub account &mdash; takes less than a minute.</p>
@@ -1004,6 +1005,12 @@ P("168-progress.html", "16:8 — Progress & Prayer Log",
     .then(function (r) { return r.json(); })
     .then(function (d) {
       var fmt = function (h) { return Number(h).toLocaleString('en-US', { maximumFractionDigits: 1 }); };
+      var fmtHM = function (min) {
+        var m = Math.max(0, Math.round(min || 0));
+        var h = Math.floor(m / 60), r = m % 60;
+        if (!h) return r + ' min';
+        return r ? h + ' hr' + (h === 1 ? '' : 's') + ' ' + r + ' min' : h + ' hr' + (h === 1 ? '' : 's');
+      };
       var goal = d.goal_hours || 5040;
       var hours = (d.total_minutes || 0) / 60;
       var pct = goal > 0 ? Math.min(100, Math.round(hours / goal * 100)) : 0;
@@ -1019,6 +1026,7 @@ P("168-progress.html", "16:8 — Progress & Prayer Log",
       } else {
         document.getElementById('prayer-remaining').textContent = fmt(rem) + ' hrs';
       }
+      document.getElementById('prayer-week').textContent = 'This week so far: ' + fmtHM(d.week_minutes);
       if (d.participants) {
         document.getElementById('prayer-updated').textContent = d.participants + ' parishioner' + (d.participants === 1 ? '' : 's') + ' logging prayer time.';
       }
