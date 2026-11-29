@@ -81,7 +81,7 @@ FOOTER_COLS = [
 ]
 
 CHURCH = HARVEST["site"]
-CSS_VERSION = "20261121c"  # bump whenever site.css changes so browsers refetch
+CSS_VERSION = "20261121d"  # bump whenever site.css changes so browsers refetch
 ORDO_URL = "https://ordinariate.net/ordo"
 GIVING_WIX = "https://www.stmichaelsallangels.com/parishioner"
 
@@ -2014,9 +2014,9 @@ def advent_calendar_body():
     cells.append('<div class="adv-day adv-blank"></div>')
     grid = '<div class="adv-cal">' + "".join(cells) + "</div>"
     legend = ('<div class="adv-legend">'
-              '<span><i style="background:#F3F0F8;"></i> Sunday</span>'
-              '<span><i style="background:#FBF1F4;"></i> Gaudete Sunday</span>'
-              '<span><i style="background:#FCF6E8;"></i> Holy Days &amp; Christmas</span>'
+              '<span><i class="lg-sun"></i> Sunday</span>'
+              '<span><i class="lg-rose"></i> Gaudete Sunday</span>'
+              '<span><i class="lg-feast"></i> Holy Days &amp; Christmas</span>'
               "</div>")
     sources = ('<p style="color:var(--muted);font-size:.86rem;margin-top:22px;">'
                "Daily readings follow the 26-day plan from "
