@@ -821,8 +821,13 @@ P("adoration.html", "Eucharistic Adoration",
   <p style="font-size:.95rem;">Need a Church Hub account? Call the parish office at <a href="tel:9038217511">903-821-7511</a> and we will set you up &mdash; then take any open half you like.</p>
   <div style="max-width:640px;margin:30px auto;border-left:3px solid var(--gold);background:#fff;padding:20px 26px;">
     <p style="margin:0;font-size:.95rem;color:var(--ink);"><strong style="color:var(--burgundy);">While you keep watch</strong> &mdash; confession is available in the church office from 10:00 to 11:00 am. Arrive with your hour and leave with a clean heart: <em>come for adoration, stay for confession.</em></p>
-  </div>
-</div>""", art="adoration-monstrance.jpg")
+      </div>
+      <h2>Wednesdays After Mass &mdash; 7:30 to 8:30 pm</h2>
+      <p>And the grace does not wait for Saturday. After the <strong>6:30 pm Mass each Wednesday</strong>, the monstrance remains on the altar and the church stays open for a second hour of quiet &mdash; the same Lord, in the middle of your busy week, waiting without a word.</p>
+      <div style="max-width:640px;margin:26px auto;border-left:3px solid var(--gold);background:#fff;padding:20px 26px;">
+        <p style="margin:0;font-size:1.02rem;color:var(--ink);">There is no sign-up here and no schedule to keep. Come straight from your pew, or slip in from the parking lot if the day got away from you. <strong>Stay for the whole hour, or come for a few minutes</strong> &mdash; <em>this time is between you and Jesus.</em> He is not measuring the minutes. He is simply glad you came.</p>
+      </div>
+    </div>""", art="adoration-monstrance.jpg")
 
 P("communion.html", "Communion",
   "The Holy Eucharist — the source and summit of the Christian life.",
