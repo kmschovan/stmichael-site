@@ -57,20 +57,123 @@
 
 <div class="prose">
   <h2>The Journey, Day by Day</h2>
-  <p>The complete itinerary &mdash; with every detail, meal, and hotel &mdash; is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s tour page</a>. Here is the shape of our ten days:</p>
+  <p>Hover over a date to peek at that day &mdash; its photo and what awaits us. The complete itinerary, with every meal and hotel, is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s tour page</a>. On a phone, tap a date.</p>
 </div>
-<div class="sched">
-  <table>
-    <tr><th>Date</th><th>Where</th><th>What Awaits Us</th></tr>
-    <tr><td>Apr 18</td><td>Overnight flight</td><td>The journey begins with an overnight flight to Portugal.</td></tr>
-    <tr><td>Apr 19&ndash;20</td><td>Fatima, Portugal</td><td>The world-famous shrine; a visit to <strong>Aljustrel</strong>, the village of the shepherd children, and the <strong>Valinhos</strong> apparition sites; the candlelight procession.</td></tr>
-    <tr><td>Apr 21</td><td>Fatima &rarr; Burgos, Spain</td><td>Morning Mass, then the long <strong>Pilgrim&rsquo;s Road</strong> to Burgos &mdash; with the chance for evening Mass.</td></tr>
-    <tr><td>Apr 22</td><td>Burgos</td><td>A walking tour of the medieval center and the <strong>Cathedral of Burgos</strong>, a UNESCO World Heritage Site and Spain&rsquo;s third-largest cathedral; a monastery visit; Mass.</td></tr>
-    <tr><td>Apr 23&ndash;24</td><td>Lourdes, France</td><td>Through the Pyrenees to the <strong>Grotto of Massabielle</strong>, where Our Lady appeared to St. Bernadette; morning Mass, a walk in Bernadette&rsquo;s footsteps, and the candlelight procession.</td></tr>
-    <tr><td>Apr 25&ndash;26</td><td>Barcelona, Spain</td><td>Celebration of Mass; a panoramic city tour, the <strong>Gothic Quarter</strong>, and the <strong>Barcelona Cathedral</strong>; free time or an optional excursion to <strong>Montserrat</strong>; farewell dinner.</td></tr>
-    <tr><td>Apr 27</td><td>Tour ends</td><td>Return home eager to share vivid memories of a beautiful land.</td></tr>
-  </table>
+
+<style>
+.pcal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; max-width: 860px; margin: 18px auto 0; }
+.pcal-day { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 6px 9px; text-align: center; cursor: default; transition: border-color .15s ease, box-shadow .15s ease; outline: none; }
+.pcal-day:hover, .pcal-day:focus-within, .pcal-day.open { border-color: var(--gold); box-shadow: 0 6px 18px rgba(20,50,79,.12); z-index: 5; }
+.pcal-dow { display: block; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.pcal-date { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.5rem; font-weight: 600; color: var(--burgundy); line-height: 1.15; }
+.pcal-mon { display: block; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.pcal-evt { display: block; font-size: .68rem; color: #5F6B76; margin-top: 3px; line-height: 1.25; }
+.pcal-pop { position: absolute; bottom: calc(100% + 12px); left: 50%; transform: translateX(-50%) translateY(4px); width: 330px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 14px 38px rgba(15,24,32,.22); padding: 0 0 12px; opacity: 0; visibility: hidden; transition: opacity .18s ease, transform .18s ease, visibility .18s; text-align: left; z-index: 20; }
+.pcal-day:hover .pcal-pop, .pcal-day:focus-within .pcal-pop, .pcal-day.open .pcal-pop { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+.pcal-pop.pop-left { left: 0; transform: translateY(4px); }
+.pcal-day:hover .pcal-pop.pop-left, .pcal-day:focus-within .pcal-pop.pop-left, .pcal-day.open .pcal-pop.pop-left { transform: translateY(0); }
+.pcal-pop.pop-right { left: auto; right: 0; transform: translateY(4px); }
+.pcal-day:hover .pcal-pop.pop-right, .pcal-day:focus-within .pcal-pop.pop-right, .pcal-day.open .pcal-pop.pop-right { transform: translateY(0); }
+.pcal-pop img { width: 100%; height: 150px; object-fit: cover; border-radius: 12px 12px 0 0; display: block; }
+.pcal-pop h4 { margin: 10px 14px 2px; font-size: .95rem; color: var(--burgundy); }
+.pcal-pop .pcal-meta { margin: 0 14px 6px; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.pcal-pop p { margin: 0 14px; font-size: .82rem; color: #3B4A57; line-height: 1.55; }
+@media (max-width: 640px) {
+  .pcal-grid { grid-template-columns: repeat(2, 1fr); }
+  .pcal-pop { position: static; display: none; width: auto; transform: none; margin-top: 10px; box-shadow: none; border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; }
+  .pcal-day.open .pcal-pop, .pcal-day:hover .pcal-pop { display: block; opacity: 1; visibility: visible; transform: none; }
+}
+</style>
+
+<div class="pcal-grid">
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Sunday</span><span class="pcal-date">18</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Depart</span>
+    <div class="pcal-pop pop-left"><img src="assets/images/pilgrimage/flight.jpg" alt="Aircraft wing over the clouds">
+      <h4>Overnight Flight</h4><span class="pcal-meta">In flight</span>
+      <p>The adventure begins with an overnight flight to Portugal.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Monday</span><span class="pcal-date">19</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Fatima</span>
+    <div class="pcal-pop"><img src="assets/images/pilgrimage/fatima.jpg" alt="Hotel Estrela de Fatima">
+      <h4>Fatima, Portugal</h4><span class="pcal-meta">Hotel Estrela de Fatima &middot; Dinner</span>
+      <p>Arrive in Fatima, Portugal&rsquo;s world-famous religious center. With no scheduled sightseeing today, spend the day as you wish &mdash; and join the candlelight procession tonight.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Tuesday</span><span class="pcal-date">20</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Aljustrel</span>
+    <div class="pcal-pop"><img src="assets/images/pilgrimage/fatima.jpg" alt="Hotel Estrela de Fatima">
+      <h4>Fatima &ndash; Aljustrel</h4><span class="pcal-meta">Hotel Estrela de Fatima &middot; Breakfast &amp; Dinner</span>
+      <p>Celebrate Mass before visiting Aljustrel, the village of the shepherd children, and Valinhos, the site of the fifth apparition. Return for free time at the basilica and its grounds.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Wednesday</span><span class="pcal-date">21</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Burgos</span>
+    <div class="pcal-pop"><img src="assets/images/pilgrimage/burgos.jpg" alt="Abba Burgos Hotel">
+      <h4>Fatima &rarr; Burgos, Spain</h4><span class="pcal-meta">Abba Burgos Hotel &middot; Breakfast</span>
+      <p>Morning Mass, then the long Pilgrim&rsquo;s Road to Burgos, straddling the R&iacute;o Arlanz&oacute;n beneath its cathedral&rsquo;s elegant spires &mdash; with evening Mass available.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Thursday</span><span class="pcal-date">22</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Burgos</span>
+    <div class="pcal-pop pop-right"><img src="assets/images/pilgrimage/burgos.jpg" alt="Abba Burgos Hotel">
+      <h4>Burgos</h4><span class="pcal-meta">Abba Burgos Hotel &middot; Breakfast &amp; Lunch</span>
+      <p>A guided walk through the medieval center and Burgos Cathedral &mdash; a UNESCO World Heritage Site, third largest in Spain &mdash; plus a monastery visit; Mass this evening.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Friday</span><span class="pcal-date">23</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Lourdes</span>
+    <div class="pcal-pop pop-left"><img src="assets/images/pilgrimage/lourdes.jpg" alt="Hotel Mercure Imperial Lourdes">
+      <h4>Burgos &rarr; Lourdes, France</h4><span class="pcal-meta">Hotel Mercure Imperial Lourdes &middot; Breakfast &amp; Dinner</span>
+      <p>Northeast through the Pyrenees to Lourdes, where Our Lady appeared to Bernadette eighteen times in 1858. Candlelight procession tonight.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Saturday</span><span class="pcal-date">24</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Lourdes</span>
+    <div class="pcal-pop"><img src="assets/images/pilgrimage/lourdes.jpg" alt="Hotel Mercure Imperial Lourdes">
+      <h4>Lourdes</h4><span class="pcal-meta">Hotel Mercure Imperial Lourdes &middot; Breakfast &amp; Dinner</span>
+      <p>Morning Mass and a walk in St. Bernadette&rsquo;s footsteps &mdash; the Boly Mill, the Cachot, and her baptismal church &mdash; then leisure in this renowned pilgrimage town.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Sunday</span><span class="pcal-date">25</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Barcelona</span>
+    <div class="pcal-pop"><img src="assets/images/pilgrimage/barcelona.jpg" alt="Occidental 1929 Hotel, Barcelona">
+      <h4>Lourdes &rarr; Barcelona, Spain</h4><span class="pcal-meta">Occidental 1929 Hotel &middot; Breakfast</span>
+      <p>Celebrate Mass, then the long journey across Spain&rsquo;s beautiful scenery to Barcelona &mdash; a first taste of the vibrant city with an evening walk near the hotel.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Monday</span><span class="pcal-date">26</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Barcelona</span>
+    <div class="pcal-pop"><img src="assets/images/pilgrimage/barcelona.jpg" alt="Occidental 1929 Hotel, Barcelona">
+      <h4>Barcelona</h4><span class="pcal-meta">Occidental 1929 Hotel &middot; Breakfast &amp; Dinner</span>
+      <p>Panoramic tour, the Gothic Quarter, and Barcelona Cathedral; afternoon at leisure or the optional Montserrat excursion; farewell dinner tonight.</p></div>
+  </div>
+  <div class="pcal-day" tabindex="0">
+    <span class="pcal-dow">Tuesday</span><span class="pcal-date">27</span><span class="pcal-mon">April</span>
+    <span class="pcal-evt">Homeward</span>
+    <div class="pcal-pop pop-right"><img src="assets/images/pilgrimage/barcelona.jpg" alt="Occidental 1929 Hotel, Barcelona">
+      <h4>Tour Ends</h4><span class="pcal-meta">Breakfast</span>
+      <p>Return home eager to share vivid memories of a beautiful land with an old, rich, and diverse cultural heritage.</p></div>
+  </div>
 </div>
+
+<script>
+/* Tap support for phones: open one tile at a time; tap elsewhere closes */
+(function () {
+  var tiles = document.querySelectorAll('.pcal-day');
+  tiles.forEach(function (t) {
+    t.addEventListener('click', function (e) {
+      var isOpen = t.classList.contains('open');
+      tiles.forEach(function (o) { o.classList.remove('open'); });
+      if (!isOpen) t.classList.add('open');
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.pcal-day')) tiles.forEach(function (t) { t.classList.remove('open'); });
+  });
+})();
+</script>
 
 <div class="prose">
   <h2>What&rsquo;s Included</h2>
