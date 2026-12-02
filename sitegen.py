@@ -853,10 +853,6 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
   </div>
 </div>
 
-<div style="max-width:900px;margin:0 auto 40px;border:1px solid var(--line);padding:10px;background:#fff;box-shadow:0 10px 30px rgba(20,50,79,.08);">
-  <img src="assets/images/pilgrimage-fatima-lourdes.jpg" alt="The Shrine of Our Lady of Fatima at night, candles aglow" style="width:100%;height:auto;display:block;">
-</div>
-
 <div class="prose">
   <h2>The Journey, Day by Day</h2>
   <p>The complete itinerary &mdash; with every detail, meal, and hotel &mdash; is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s tour page</a>. Here is the shape of our ten days:</p>
