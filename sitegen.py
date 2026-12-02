@@ -839,15 +839,15 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
 </div>
 
 <div class="info-grid" style="grid-template-columns:repeat(3,minmax(0,240px));justify-content:center;margin-bottom: 40px;">
-  <div class="info-card">
+  <div class="info-card" style="text-align:center;">
     <h3>Dates</h3>
     <p><strong>April 18 &ndash; 27, 2027</strong><br>10 days &middot; 14 meals</p>
   </div>
-  <div class="info-card">
+  <div class="info-card" style="text-align:center;">
     <h3>Price Per Person</h3>
     <p><strong>From $4,299</strong> (double)<br>$4,999 single &mdash; limited</p>
   </div>
-  <div class="info-card">
+  <div class="info-card" style="text-align:center;">
     <h3>Activity Level</h3>
     <p><strong>2 &mdash; Moderate</strong><br>Two to three miles of walking a day</p>
   </div>
