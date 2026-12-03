@@ -1179,7 +1179,7 @@ P("168-introduction.html", "16:8 — Introduction",
 
 P("168-progress.html", "16:8 — Progress & Prayer Log",
   "Live parish prayer progress for 16:8 at St. Michael's — watch the progress meter climb and log your own prayer minutes.",
-  "16:8", "16:8 Parish Prayer Progress",
+  "16:8", "16:8 Prayer Progress",
   """<div class="prose">
   <p class="lead">Every minute of prayer offered by our parishioners raises the progress meter below &mdash; Adoration time, daily prayer, family prayer: it all counts toward our goal of <strong>5,040 hours</strong> of prayer offered over the year.</p>
   <p>Missed the introduction? <a href="168-introduction.html">Learn about 16:8 and how to join</a>.</p>
@@ -1187,7 +1187,7 @@ P("168-progress.html", "16:8 — Progress & Prayer Log",
 
 <div class="fund-meter-card">
   <div class="fund-meter-head">
-    <span class="fund-meter-title">16:8 Parish Prayer Meter</span>
+    <span class="fund-meter-title">16:8 Prayer Meter</span>
     <span class="fund-meter-tag">Live Progress</span>
   </div>
   <div class="fund-meter-body thermo">
@@ -1258,7 +1258,7 @@ P("168-progress.html", "16:8 — Progress & Prayer Log",
   </div>
   <div class="give-card">
     <h3>2 &middot; New Account</h3>
-    <p>Create a free account with your email. The <strong>16:8 Coordinator</strong> approves new logins &mdash; you will get an email the moment yours is enabled. <a href="https://scheduler.stmichaelsallangels.com/#/register" target="_blank" rel="noopener">Create your account &rarr;</a></p>
+    <p>Create a <strong>Church Hub</strong> account with your email. The <strong>16:8 Coordinator</strong> approves new logins &mdash; you will get an email the moment yours is enabled. <a href="https://scheduler.stmichaelsallangels.com/#/register" target="_blank" rel="noopener">Create your account &rarr;</a></p>
   </div>
   <div class="give-card">
     <h3>3 &middot; Log and Grow</h3>
