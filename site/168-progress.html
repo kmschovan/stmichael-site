@@ -83,11 +83,14 @@
       var goal = d.goal_hours || 5040;
       var hours = (d.total_minutes || 0) / 60;
       var pct = goal > 0 ? Math.min(100, Math.round(hours / goal * 100)) : 0;
+      // Seed a small visible fill once logging has begun — early numbers are
+      // too tiny to render a fraction of a pixel, and folks should see we're on the board.
+      var fillPct = hours > 0 ? Math.max(pct, 3) : 0;
       document.getElementById('prayer-goal').textContent = fmt(goal) + ' hrs';
       document.getElementById('prayer-total').textContent = fmt(hours) + ' hrs';
       document.getElementById('prayer-pct').textContent = pct + '%';
       document.getElementById('prayer-track').setAttribute('aria-valuenow', pct);
-      document.getElementById('prayer-fill').style.height = pct + '%';
+      document.getElementById('prayer-fill').style.height = fillPct + '%';
       var rem = Math.max(0, goal - hours);
       if (pct >= 100) {
         document.getElementById('prayer-remaining').textContent = 'Goal reached!';
