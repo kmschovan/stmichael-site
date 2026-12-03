@@ -1319,8 +1319,15 @@ P("168-reflections.html", "16:8 — Weekly Reflections",
           verse.innerHTML = '&ldquo;I keep the Lord always before me.&rdquo; &mdash; <a href="https://www.biblegateway.com/passage/?search=Psalm%2016%3A8&version=RSVCE" target="_blank" rel="noopener">Psalm 16:8</a>';
           card.appendChild(verse);
         }
-        var body = document.createElement('p');
-        body.textContent = r.body;
+        var body = document.createElement('div');
+        body.style.cssText = 'line-height:1.6;';
+        if ((r.body || '').indexOf('<') === -1) {
+          // legacy plain-text entries keep their line breaks
+          body.style.whiteSpace = 'pre-wrap';
+          body.textContent = r.body;
+        } else {
+          body.innerHTML = r.body;
+        }
         card.appendChild(body);
         var meta = document.createElement('p');
         meta.style.color = 'var(--muted)';
