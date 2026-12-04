@@ -38,6 +38,12 @@
   <div class="wrap"><div class="prose">
   <p class="lead">Each day the Church feeds us from Scripture at Mass. The readings below follow today's Mass in the lectionary of the Personal Ordinariate of the Chair of Saint Peter &mdash; tap any citation to read the passage at Bible Gateway (NRSVCE).</p>
 </div>
+<div class="prose" id="podcast-card" style="max-width:760px;">
+  <h2>Listen to Today&rsquo;s Readings</h2>
+  <p>The USCCB publishes the day&rsquo;s Mass readings as a short audio podcast &mdash; perfect in the car or on a walk. It follows the same calendar date as the readings below.</p>
+  <audio id="podcast-audio" controls preload="none" style="width:100%;margin-top:6px;"></audio>
+  <p id="podcast-note" style="color:var(--muted);font-size:.84rem;margin-top:8px;">Loading today&rsquo;s podcast&hellip;</p>
+</div>
 <div class="prose" id="readings-card">
   <p>Fetching today's readings&hellip;</p>
 </div>
@@ -104,6 +110,17 @@
       foot.style.color = 'var(--muted)'; foot.style.fontSize = '.86rem'; foot.style.marginTop = '14px';
       foot.textContent = 'Citations open at Bible Gateway in the New Revised Standard Version, Catholic Edition.';
       wrap.appendChild(foot);
+      // Podcast for the same day (USCCB via SoundCloud)
+      try {
+        var audio = document.getElementById('podcast-audio');
+        var note = document.getElementById('podcast-note');
+        if (d.podcast && d.podcast.url) {
+          audio.src = d.podcast.url;
+          note.textContent = 'Playing: ' + (d.podcast.title || 'Daily Mass Reading Podcast') + ' — from the USCCB.';
+        } else {
+          note.innerHTML = 'No podcast episode is published for today yet &mdash; it usually appears by mid-morning. You can also <a href="https://bible.usccb.org/podcasts/daily-mass-reading-podcast" target="_blank" rel="noopener">browse the USCCB podcast page</a>.';
+        }
+      } catch (pe) {}
     })
     .catch(function () {
       wrap.textContent = '';
