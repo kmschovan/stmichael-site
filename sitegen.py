@@ -2011,6 +2011,12 @@ P("daily-readings.html", "Daily Mass Readings",
       var h2 = document.createElement('h2');
       h2.textContent = d.title || 'Holy Mass';
       wrap.appendChild(h2);
+      if (d.vigil) {
+        var vnote = document.createElement('p');
+        vnote.style.cssText = 'font-weight:600;color:var(--burgundy);margin:0 0 10px;';
+        vnote.textContent = 'This is the 6:00 pm Saturday Vigil Mass \u2014 it uses the readings of tomorrow\u2019s Mass, shown below (the page switches at 2:00 pm).';
+        wrap.appendChild(vnote);
+      }
       var bits = [];
       if (d.date) {
         var dt = new Date(d.date + 'T12:00:00');
