@@ -536,6 +536,7 @@ P("prayers.html", "Prayers & Intentions",
     <label for="pr-email">Email Address <span id="pr-email-req" style="color:#b91c1c;">(required for Mass intentions)</span></label>
     <input id="pr-email" name="email" type="email" placeholder="you@example.com">
     <input type="text" name="website" id="pr-web" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="ts" id="pr-ts" value="">
     <button class="btn btn-primary" type="submit" id="prayerSend">Send Request</button>
   </form>
   <div id="prayerThanks" style="display:none;background:rgba(176,122,42,.12);border:1px solid var(--gold);padding:16px 18px;margin-top:12px;">
@@ -552,6 +553,7 @@ function prSyncContact() {
 }
 prType.addEventListener("change", prSyncContact);
 prSyncContact();
+document.getElementById("pr-ts").value = Date.now();
 document.getElementById("prayerForm").addEventListener("submit", function (e) {
   e.preventDefault();
   var btn = document.getElementById("prayerSend");
@@ -565,7 +567,8 @@ document.getElementById("prayerForm").addEventListener("submit", function (e) {
       type: prType.value,
       phone: document.getElementById("pr-phone").value,
       email: document.getElementById("pr-email").value,
-      website: document.getElementById("pr-web").value
+      website: document.getElementById("pr-web").value,
+      ts: Number(document.getElementById("pr-ts").value) || 0
     })
   }).then(function (r) {
     if (!r.ok) return r.json().catch(function () {}).then(function (d) { throw new Error((d && d.error) || "send failed"); });
@@ -1375,6 +1378,7 @@ P("contact.html", "Contact Us",
     <label for="c-msg">Message *</label>
     <textarea id="c-msg" name="message" rows="6" required placeholder="How can we help?"></textarea>
     <input type="text" name="website" id="c-web" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="ts" id="c-ts" value="">
     <button class="btn btn-primary" type="submit" id="contactSend">Send Message</button>
   </form>
   <div id="contactThanks" style="display:none;background:rgba(176,122,42,.12);border:1px solid var(--gold);padding:16px 18px;margin-top:12px;">
@@ -1383,6 +1387,7 @@ P("contact.html", "Contact Us",
   <div id="contactError" style="display:none;color:#b91c1c;margin-top:12px;font-size:.92rem;"></div>
 </div>
 <script>
+document.getElementById("c-ts").value = Date.now();
 document.getElementById("contactForm").addEventListener("submit", function (e) {
   e.preventDefault();
   var btn = document.getElementById("contactSend");
@@ -1391,10 +1396,11 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
-      name: document.getElementById("c-name").value,
-      email: document.getElementById("c-email").value,
-      message: document.getElementById("c-msg").value,
-      website: document.getElementById("c-web").value
+    name: document.getElementById("c-name").value,
+    email: document.getElementById("c-email").value,
+    message: document.getElementById("c-msg").value,
+    website: document.getElementById("c-web").value,
+    ts: Number(document.getElementById("c-ts").value) || 0
     })
   }).then(function (r) {
     if (!r.ok) return r.json().catch(function () {}).then(function (d) { throw new Error((d && d.error) || "send failed"); });
