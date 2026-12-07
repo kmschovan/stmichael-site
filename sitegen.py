@@ -1960,6 +1960,19 @@ for _t, _h in MASS_SECTIONS:
     mass_body += f'<details class="faq-item" name="mass"><summary>{_t}</summary><div class="faq-a">{_h}</div></details>'
     mass_body += '\n'
 mass_body += """<p style="color:var(--muted);font-size:.86rem;margin-top:14px;">The text of Holy Mass follows <strong>Divine Worship: The Missal</strong> of the <a href="https://ordinariate.net/" target="_blank" rel="noopener">Personal Ordinariate of the Chair of Saint Peter</a>. Questions? Call the office at <a href="tel:9038217511">903-821-7511</a> or use the <a href="contact.html">contact form</a>.</p></div>
+
+<div class="prose">
+  <h2>Catholic Mass 101 &mdash; Worth a Periodic Review</h2>
+  <p>We sit in the same pew every Sunday. We know when to kneel, when to stand, and the responses by heart. And somewhere along the way, it is easy for the words to become familiar furniture &mdash; present, comfortable, and no longer really seen.</p>
+  <p>But nothing at Mass is accidental. Every prayer, every movement, every quiet moment carries a meaning that took the Church two thousand years to perfect &mdash; and much of it we were never formally taught. Even cradle Catholics, even lifelong regulars, discover in a short review just how much was hiding in plain sight: <em>why</em> we do what we do, and <em>Who</em> we are doing it for.</p>
+  <p>So here is a refresh for all of us &mdash; the newcomer, the regular, and the ones who could lead the responses half-asleep. Fr. Mike Schmitz walks through every part of the Mass and what it actually means. Take it in slowly; you may never hear Mass the same way again.</p>
+</div>
+<div style="max-width:880px;margin:8px auto 0;">
+  <div class="video-embed">
+    <iframe src="https://www.youtube-nocookie.com/embed/RS8NrJ0Y5O8?rel=0" title="Catholic Mass 101: Learn Every Part of the Mass and What It Means — Fr. Mike Schmitz" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  <p class="video-caption">Watch: <strong>Catholic Mass 101 &mdash; Learn Every Part of the Mass and What It Means</strong> &mdash; with thanks to <a href="https://www.youtube.com/@AscensionPresents" target="_blank" rel="noopener">Ascension Presents</a> on YouTube.</p>
+</div>
 <script>
 (function () {
   var probe = document.createElement("details");
