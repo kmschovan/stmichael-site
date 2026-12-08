@@ -860,8 +860,8 @@ P("adoration-etiquette.html", "Adoration Etiquette",
 </div>
 
 <div style="text-align:center;margin:26px 0 0;">
-  <a class="btn btn-primary" style="font-size:1.02rem;padding:15px 34px;" href="https://scheduler.stmichaelsallangels.com/?view=adoration" target="_blank" rel="noopener">Sign Up for Adoration &rarr;</a>
-  <p style="margin-top:14px;color:var(--muted);font-size:.9rem;">Saturdays 10:00 &ndash; 11:00 am &middot; Wednesdays 7:30 &ndash; 8:30 pm after Mass &middot; <a href="adoration.html">learn more</a></p>
+  <a class="btn btn-primary" style="font-size:1.02rem;padding:15px 34px;" href="https://scheduler.stmichaelsallangels.com/?view=adoration" target="_blank" rel="noopener">Sign Up for Saturday Adoration &rarr;</a>
+  <p style="margin-top:14px;color:var(--muted);font-size:.9rem;">Sign-ups are for <strong>Saturday mornings, 10:00 &ndash; 11:00 am</strong> &mdash; no sign-up is needed for the Wednesday hour after Mass &middot; <a href="adoration.html">learn more</a></p>
 </div>""")
 
 P("pilgrimage.html", "Pilgrimage with Father Randall",
