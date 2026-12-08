@@ -511,6 +511,14 @@ details.faq-item[open] summary { border-bottom: 1px solid var(--line); }
 .adv-legend .lg-sun { background: #E7DFF6; box-shadow: inset 0 4px 0 #5B2A83; }
 .adv-legend .lg-rose { background: #FADCE7; box-shadow: inset 0 4px 0 #D0608A; }
 .adv-legend .lg-feast { background: #FBEDC8; box-shadow: inset 0 4px 0 #B07A2A; }
+
+/* Adoration Etiquette — numbered courtesies with gold Cormorant numerals */
+.etq-list { max-width: 760px; margin: 26px auto 0; background: #fff; border: 1px solid var(--line); padding: 4px 26px; }
+.etq-item { display: flex; gap: 18px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.etq-item:last-child { border-bottom: none; }
+.etq-n { flex: 0 0 auto; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; font-weight: 600; color: var(--gold); line-height: 1; min-width: 34px; text-align: center; padding-top: 2px; }
+.etq-item h3 { margin: 0 0 4px; font-size: 1.05rem; color: var(--burgundy); }
+.etq-item p { margin: 0; font-size: .92rem; color: var(--ink); line-height: 1.55; }
 @media (max-width: 640px) {
   .adv-day { min-height: 84px; padding: 4px 4px 6px; }
   .adv-date { font-size: .58rem; }

@@ -52,6 +52,7 @@ NAV = [
         ("Advent 2026", "advent-2026.html", False),
         ("OCIA — Becoming Catholic", "ocia.html", False),
         ("Order of the Mass", "order-of-mass.html", False),
+        ("Adoration Etiquette", "adoration-etiquette.html", False),
         ("Daily Mass Readings", "daily-readings.html", False),
         ("Mass Details", "https://scheduler.stmichaelsallangels.com/display.html", True),
         ("Mass Details (mobile)", "https://scheduler.stmichaelsallangels.com/display_mobile.html", True),
@@ -82,7 +83,7 @@ FOOTER_COLS = [
 ]
 
 CHURCH = HARVEST["site"]
-CSS_VERSION = "20261121f"  # bump whenever site.css changes so browsers refetch
+CSS_VERSION = "20261121g"  # bump whenever site.css changes so browsers refetch
 ORDO_URL = "https://ordinariate.net/ordo"
 GIVING_WIX = "https://www.stmichaelsallangels.com/parishioner"
 
@@ -832,6 +833,36 @@ P("adoration.html", "Eucharistic Adoration",
         <p style="margin:0;font-size:1.02rem;color:var(--ink);">There is no sign-up here and no schedule to keep. Come straight from your pew, or slip in from the parking lot if the day got away from you. <strong>Stay for the whole hour, or come for a few minutes</strong> &mdash; <em>this time is between you and Jesus.</em> He is not measuring the minutes. He is simply glad you came.</p>
       </div>
     </div>""", art="adoration-monstrance.jpg")
+
+P("adoration-etiquette.html", "Adoration Etiquette",
+  "Adoration etiquette at Saint Michael & All Angels — the do's and don'ts when before the Blessed Sacrament, so every heart can keep watch in peace.",
+  "Resources", "Adoration Etiquette",
+  """<div class="prose">
+  <p class="lead"><em>Do&rsquo;s and don&rsquo;ts when before the Blessed Sacrament</em> &mdash; ten small courtesies that keep the chapel a place of encounter.</p>
+  <p>Eucharistic Adoration is unlike any other hour of the week: the Lord Himself is present on the altar, and the room becomes something like the threshold of heaven. These are not rules for their own sake &mdash; each one exists so that every person who comes, including you, can meet Him in silence and peace. New to adoration? See <a href="adoration.html">our adoration page</a> for times and sign-ups.</p>
+</div>
+
+<div class="etq-list">
+  <div class="etq-item"><span class="etq-n">1</span><div><h3>Prepare Your Heart</h3><p>Come with an intention. On the way in, remind yourself that you are entering the presence of Jesus Himself &mdash; Body, Blood, Soul, and Divinity.</p></div></div>
+  <div class="etq-item"><span class="etq-n">2</span><div><h3>Enter in Silence</h3><p>This is not a place for conversation. Save the greetings for the parking lot &mdash; silence inside honors His Real Presence.</p></div></div>
+  <div class="etq-item"><span class="etq-n">3</span><div><h3>Genuflect or Kneel</h3><p>Bend the knee toward the monstrance before sitting or leaving your pew. It is a small act of the body that teaches the soul.</p></div></div>
+  <div class="etq-item"><span class="etq-n">4</span><div><h3>Dress Modestly</h3><p>Come as you would before a king. Clothing that reflects reverence and humility keeps the focus where it belongs.</p></div></div>
+  <div class="etq-item"><span class="etq-n">5</span><div><h3>No Phones</h3><p>Silence them or leave them in the car. Never scroll in front of the Eucharist &mdash; the world can wait one hour; He waits far longer.</p></div></div>
+  <div class="etq-item"><span class="etq-n">6</span><div><h3>Be Still</h3><p>Avoid unnecessary movement. Settle into your pew and let your body reflect the interior prayer of your soul.</p></div></div>
+  <div class="etq-item"><span class="etq-n">7</span><div><h3>Respect Others&rsquo; Prayer</h3><p>Enter and exit quietly, and never distract another adorer. Their hour with Him is as precious as yours.</p></div></div>
+  <div class="etq-item"><span class="etq-n">8</span><div><h3>Pray &mdash; or Simply Be with Him</h3><p>Speak from the heart, pray a decade of the Rosary, read Scripture, or simply sit and look at Him. There is no wrong way to keep company with the Lord.</p></div></div>
+  <div class="etq-item"><span class="etq-n">9</span><div><h3>Do Not Rush</h3><p>Adoration is not something to &ldquo;get through.&rdquo; Remain as long as you can &mdash; even a few unhurried minutes outweigh a hurried hour.</p></div></div>
+  <div class="etq-item"><span class="etq-n">10</span><div><h3>Leave Reverently</h3><p>Genuflect again on leaving, and thank Him for the time spent together. Carry the quiet you found back into your week.</p></div></div>
+</div>
+
+<div style="max-width:640px;margin:34px auto 0;border-left:3px solid var(--gold);background:#fff;padding:20px 26px;">
+  <p style="margin:0;font-size:1.02rem;color:var(--ink);"><em>&ldquo;Could you not watch with me one hour?&rdquo;</em> &mdash; <a href="https://www.biblegateway.com/passage/?search=Matthew%2026:40&version=NRSVCE" target="_blank" rel="noopener">Matthew 26:40</a></p>
+</div>
+
+<div style="text-align:center;margin:26px 0 0;">
+  <a class="btn btn-primary" style="font-size:1.02rem;padding:15px 34px;" href="https://scheduler.stmichaelsallangels.com/?view=adoration" target="_blank" rel="noopener">Sign Up for Adoration &rarr;</a>
+  <p style="margin-top:14px;color:var(--muted);font-size:.9rem;">Saturdays 10:00 &ndash; 11:00 am &middot; Wednesdays 7:30 &ndash; 8:30 pm after Mass &middot; <a href="adoration.html">learn more</a></p>
+</div>""", art="adoration-monstrance.jpg")
 
 P("pilgrimage.html", "Pilgrimage with Father Randall",
   "Travel with Father Randall on a pilgrimage to Fatima, Lourdes, and Barcelona — April 18–27, 2027, ten days of prayer and beautiful places. Booked through Collette.",
