@@ -519,6 +519,13 @@ details.faq-item[open] summary { border-bottom: 1px solid var(--line); }
 .etq-n { flex: 0 0 auto; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; font-weight: 600; color: var(--gold); line-height: 1; min-width: 34px; text-align: center; padding-top: 2px; }
 .etq-item h3 { margin: 0 0 4px; font-size: 1.05rem; color: var(--burgundy); }
 .etq-item p { margin: 0; font-size: .92rem; color: var(--ink); line-height: 1.55; }
+
+/* Pilgrimage photo gallery — framed site photos with captions */
+.pilg-gallery { max-width: 900px; margin: 24px auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.pilg-gallery figure { margin: 0; background: #fff; border: 1px solid var(--line); padding: 10px 10px 12px; box-shadow: 0 8px 26px rgba(20,50,79,.08); }
+.pilg-gallery img { width: 100%; height: 240px; object-fit: cover; display: block; }
+.pilg-gallery figcaption { margin-top: 9px; text-align: center; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; font-style: italic; color: var(--burgundy); }
+@media (max-width: 640px) { .pilg-gallery { grid-template-columns: 1fr; } .pilg-gallery img { height: 210px; } }
 @media (max-width: 640px) {
   .adv-day { min-height: 84px; padding: 4px 4px 6px; }
   .adv-date { font-size: .58rem; }

@@ -83,7 +83,7 @@ FOOTER_COLS = [
 ]
 
 CHURCH = HARVEST["site"]
-CSS_VERSION = "20261121g"  # bump whenever site.css changes so browsers refetch
+CSS_VERSION = "20261121h"  # bump whenever site.css changes so browsers refetch
 ORDO_URL = "https://ordinariate.net/ordo"
 GIVING_WIX = "https://www.stmichaelsallangels.com/parishioner"
 
@@ -888,128 +888,29 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
 </div>
 
 <div class="prose">
-  <h2>The Journey, Day by Day</h2>
-  <p>Hover over a date to peek at that day &mdash; its photo and what awaits us. The complete itinerary, with every meal and hotel, is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s tour page</a>. On a phone, tap a date.</p>
+  <h2>The Journey</h2>
+  <p>Our ten days together: <strong>Fatima</strong>, Portugal&rsquo;s world-famous shrine and the village of the shepherd children; morning Mass on the <strong>Pilgrim&rsquo;s Road</strong> to <strong>Burgos</strong> and its great Gothic cathedral; through the Pyrenees to <strong>Lourdes</strong>, where Our Lady appeared to St. Bernadette at the Grotto of Massabielle; and <strong>Barcelona</strong>, its Gothic Quarter, cathedral, and the uplifting optional visit to Montserrat &mdash; with daily Mass and the candlelight processions at both shrines. The complete day-by-day itinerary is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s tour page</a>.</p>
 </div>
 
-<style>
-.pcal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; max-width: 860px; margin: 18px auto 0; }
-.pcal-day { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 6px 9px; text-align: center; cursor: default; transition: border-color .15s ease, box-shadow .15s ease; outline: none; }
-.pcal-day:hover, .pcal-day:focus-within, .pcal-day.open { border-color: var(--gold); box-shadow: 0 6px 18px rgba(20,50,79,.12); z-index: 5; }
-.pcal-dow { display: block; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-.pcal-date { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.5rem; font-weight: 600; color: var(--burgundy); line-height: 1.15; }
-.pcal-mon { display: block; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
-.pcal-evt { display: block; font-size: .68rem; color: #5F6B76; margin-top: 3px; line-height: 1.25; }
-.pcal-pop { position: absolute; bottom: calc(100% + 12px); left: 50%; transform: translateX(-50%) translateY(4px); width: 330px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 14px 38px rgba(15,24,32,.22); padding: 0 0 12px; opacity: 0; visibility: hidden; transition: opacity .18s ease, transform .18s ease, visibility .18s; text-align: left; z-index: 20; }
-.pcal-day:hover .pcal-pop, .pcal-day:focus-within .pcal-pop, .pcal-day.open .pcal-pop { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
-.pcal-pop.pop-left { left: 0; transform: translateY(4px); }
-.pcal-day:hover .pcal-pop.pop-left, .pcal-day:focus-within .pcal-pop.pop-left, .pcal-day.open .pcal-pop.pop-left { transform: translateY(0); }
-.pcal-pop.pop-right { left: auto; right: 0; transform: translateY(4px); }
-.pcal-day:hover .pcal-pop.pop-right, .pcal-day:focus-within .pcal-pop.pop-right, .pcal-day.open .pcal-pop.pop-right { transform: translateY(0); }
-.pcal-pop img { width: 100%; height: 150px; object-fit: cover; border-radius: 12px 12px 0 0; display: block; }
-.pcal-pop h4 { margin: 10px 14px 2px; font-size: .95rem; color: var(--burgundy); }
-.pcal-pop .pcal-meta { margin: 0 14px 6px; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
-.pcal-pop p { margin: 0 14px; font-size: .82rem; color: #3B4A57; line-height: 1.55; }
-@media (max-width: 640px) {
-  .pcal-grid { grid-template-columns: repeat(2, 1fr); }
-  .pcal-pop { position: static; display: none; width: auto; transform: none; margin-top: 10px; box-shadow: none; border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; }
-  .pcal-day.open .pcal-pop, .pcal-day:hover .pcal-pop { display: block; opacity: 1; visibility: visible; transform: none; }
-}
-</style>
-
-<div class="pcal-grid">
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Sunday</span><span class="pcal-date">18</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Depart</span>
-    <div class="pcal-pop pop-left"><img src="assets/images/pilgrimage/flight.jpg" alt="Aircraft wing over the clouds">
-      <h4>Overnight Flight</h4><span class="pcal-meta">In flight</span>
-      <p>The adventure begins with an overnight flight to Portugal.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Monday</span><span class="pcal-date">19</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Fatima</span>
-    <div class="pcal-pop"><img src="assets/images/pilgrimage/fatima.jpg" alt="Hotel Estrela de Fatima">
-      <h4>Fatima, Portugal</h4><span class="pcal-meta">Hotel Estrela de Fatima &middot; Dinner</span>
-      <p>Arrive in Fatima, Portugal&rsquo;s world-famous religious center. With no scheduled sightseeing today, spend the day as you wish &mdash; and join the candlelight procession tonight.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Tuesday</span><span class="pcal-date">20</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Aljustrel</span>
-    <div class="pcal-pop"><img src="assets/images/pilgrimage/fatima.jpg" alt="Hotel Estrela de Fatima">
-      <h4>Fatima &ndash; Aljustrel</h4><span class="pcal-meta">Hotel Estrela de Fatima &middot; Breakfast &amp; Dinner</span>
-      <p>Celebrate Mass before visiting Aljustrel, the village of the shepherd children, and Valinhos, the site of the fifth apparition. Return for free time at the basilica and its grounds.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Wednesday</span><span class="pcal-date">21</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Burgos</span>
-    <div class="pcal-pop"><img src="assets/images/pilgrimage/burgos.jpg" alt="Abba Burgos Hotel">
-      <h4>Fatima &rarr; Burgos, Spain</h4><span class="pcal-meta">Abba Burgos Hotel &middot; Breakfast</span>
-      <p>Morning Mass, then the long Pilgrim&rsquo;s Road to Burgos, straddling the R&iacute;o Arlanz&oacute;n beneath its cathedral&rsquo;s elegant spires &mdash; with evening Mass available.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Thursday</span><span class="pcal-date">22</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Burgos</span>
-    <div class="pcal-pop pop-right"><img src="assets/images/pilgrimage/burgos.jpg" alt="Abba Burgos Hotel">
-      <h4>Burgos</h4><span class="pcal-meta">Abba Burgos Hotel &middot; Breakfast &amp; Lunch</span>
-      <p>A guided walk through the medieval center and Burgos Cathedral &mdash; a UNESCO World Heritage Site, third largest in Spain &mdash; plus a monastery visit; Mass this evening.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Friday</span><span class="pcal-date">23</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Lourdes</span>
-    <div class="pcal-pop pop-left"><img src="assets/images/pilgrimage/lourdes.jpg" alt="Hotel Mercure Imperial Lourdes">
-      <h4>Burgos &rarr; Lourdes, France</h4><span class="pcal-meta">Hotel Mercure Imperial Lourdes &middot; Breakfast &amp; Dinner</span>
-      <p>Northeast through the Pyrenees to Lourdes, where Our Lady appeared to Bernadette eighteen times in 1858. Candlelight procession tonight.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Saturday</span><span class="pcal-date">24</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Lourdes</span>
-    <div class="pcal-pop"><img src="assets/images/pilgrimage/lourdes.jpg" alt="Hotel Mercure Imperial Lourdes">
-      <h4>Lourdes</h4><span class="pcal-meta">Hotel Mercure Imperial Lourdes &middot; Breakfast &amp; Dinner</span>
-      <p>Morning Mass and a walk in St. Bernadette&rsquo;s footsteps &mdash; the Boly Mill, the Cachot, and her baptismal church &mdash; then leisure in this renowned pilgrimage town.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Sunday</span><span class="pcal-date">25</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Barcelona</span>
-    <div class="pcal-pop"><img src="assets/images/pilgrimage/barcelona.jpg" alt="Occidental 1929 Hotel, Barcelona">
-      <h4>Lourdes &rarr; Barcelona, Spain</h4><span class="pcal-meta">Occidental 1929 Hotel &middot; Breakfast</span>
-      <p>Celebrate Mass, then the long journey across Spain&rsquo;s beautiful scenery to Barcelona &mdash; a first taste of the vibrant city with an evening walk near the hotel.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Monday</span><span class="pcal-date">26</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Barcelona</span>
-    <div class="pcal-pop"><img src="assets/images/pilgrimage/barcelona.jpg" alt="Occidental 1929 Hotel, Barcelona">
-      <h4>Barcelona</h4><span class="pcal-meta">Occidental 1929 Hotel &middot; Breakfast &amp; Dinner</span>
-      <p>Panoramic tour, the Gothic Quarter, and Barcelona Cathedral; afternoon at leisure or the optional Montserrat excursion; farewell dinner tonight.</p></div>
-  </div>
-  <div class="pcal-day" tabindex="0">
-    <span class="pcal-dow">Tuesday</span><span class="pcal-date">27</span><span class="pcal-mon">April</span>
-    <span class="pcal-evt">Homeward</span>
-    <div class="pcal-pop pop-right"><img src="assets/images/pilgrimage/barcelona.jpg" alt="Occidental 1929 Hotel, Barcelona">
-      <h4>Tour Ends</h4><span class="pcal-meta">Breakfast</span>
-      <p>Return home eager to share vivid memories of a beautiful land with an old, rich, and diverse cultural heritage.</p></div>
-  </div>
+<div class="pilg-gallery">
+  <figure><img src="assets/images/pilgrimage/fatima.jpg" alt="The Sanctuary of Our Lady of Fatima"><figcaption>Fatima, Portugal</figcaption></figure>
+  <figure><img src="assets/images/pilgrimage/burgos.jpg" alt="Burgos Cathedral, Spain"><figcaption>Cathedral of Burgos, Spain</figcaption></figure>
+  <figure><img src="assets/images/pilgrimage/lourdes.jpg" alt="Lourdes, France"><figcaption>Lourdes, France &mdash; the Grotto</figcaption></figure>
+  <figure><img src="assets/images/pilgrimage/montserrat.jpg" alt="The Abbey of Montserrat"><figcaption>Montserrat &mdash; optional excursion</figcaption></figure>
+  <figure><img src="assets/images/pilgrimage/bcn-cath.jpg" alt="Barcelona Cathedral"><figcaption>Barcelona Cathedral</figcaption></figure>
+  <figure><img src="assets/images/pilgrimage/columbus.jpg" alt="Columbus Monument, Barcelona"><figcaption>Columbus Monument &amp; Montju&iuml;c, Barcelona</figcaption></figure>
 </div>
 
-<script>
-/* Tap support for phones: open one tile at a time; tap elsewhere closes */
-(function () {
-  var tiles = document.querySelectorAll('.pcal-day');
-  tiles.forEach(function (t) {
-    t.addEventListener('click', function (e) {
-      var isOpen = t.classList.contains('open');
-      tiles.forEach(function (o) { o.classList.remove('open'); });
-      if (!isOpen) t.classList.add('open');
-    });
-  });
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('.pcal-day')) tiles.forEach(function (t) { t.classList.remove('open'); });
-  });
-})();
+<div class="prose">
+  <h2>Possible Additional Visits</h2>
+  <p>Many of our travelers are extending the trip: <strong>the day before departure</strong> with a tour to the Convent of Christ in Tomar, Almourol Castle, &Oacute;bidos, Nazar&eacute;, and the Monastery of Batalha in Portugal &mdash; and <strong>an extra day in Barcelona</strong> after the tour for Park G&uuml;ell, the markets, Barceloneta Beach, the Sagrada Fam&iacute;lia, and a rooftop sunset over the city. These add-ons are arranged through our group &mdash; ask <strong>Jana Keese</strong> for the details and current plans.</p>
+</div>
+ })();
 </script>
 
 <div class="prose">
   <h2>What&rsquo;s Included</h2>
-  <p>The price includes <strong>round-trip air from Dallas/Fort Worth International</strong>, air taxes and fees, hotel transfers, and <strong>14 meals</strong> (breakfasts and dinners as noted in the itinerary), along with a professional tour manager and all scheduled sightseeing. An optional <strong>travel protection plan</strong> &mdash; covering trip cancellation and interruption, medical emergencies, and baggage &mdash; is available for $549 per person and is recommended. Full pricing details are on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s site</a>.</p>
+  <p>The price includes <strong>round-trip air from Dallas/Fort Worth International</strong>, air taxes and fees, hotel transfers, and <strong>14 meals</strong> (breakfasts and dinners as noted in the itinerary), along with a professional tour manager and all scheduled sightseeing. Full pricing details are on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s site</a>.</p>
 </div>
 
 <div style="max-width:760px;margin:36px auto 0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(20,50,79,.08);">
@@ -1038,10 +939,10 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
     <p>We travel <strong>April 18 &ndash; 27, 2027</strong> &mdash; ten days, with an overnight flight on the 18th and the tour ending on the 27th. Along the way the tour includes <strong>14 meals</strong> (breakfasts and dinners as noted in the <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">full itinerary</a>).</p>
   </div></details>
   <details class="faq-item" name="pilgrimfaq"><summary>What does it cost, and what is included in the price?</summary><div class="faq-a">
-    <p>The price is <strong>from $4,299 per person (double occupancy)</strong>; single rooms are $4,999 and are limited &mdash; first come, first served. The price includes <strong>round-trip air from Dallas/Fort Worth International</strong>, air taxes and fees, hotel transfers, and the meals and sightseeing listed on the tour. The optional travel protection plan is $549 per person. See the <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">pricing section on Collette&rsquo;s page</a>.</p>
+    <p>The price is <strong>from $4,299 per person (double occupancy)</strong>; single rooms are $4,999 and are limited &mdash; first come, first served. The price includes <strong>round-trip air from Dallas/Fort Worth International</strong>, air taxes and fees, hotel transfers, and the meals and sightseeing listed on the tour. Full pricing details are on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s page</a>.</p>
   </div></details>
   <details class="faq-item" name="pilgrimfaq"><summary>How do I sign up?</summary><div class="faq-a">
-    <p>Two ways. Contact <strong>Jana Keese</strong> &mdash; call <a href="tel:9036243359">(903) 624-3359</a> or email <a href="mailto:janakeese@gmail.com">janakeese@gmail.com</a> &mdash; and she will walk you through it (booking <strong>#1405255</strong>). Or sign up yourself on <a href="https://gateway.gocollette.com/GroupReservation/1405255/PersonalInformation?isNew=1" target="_blank" rel="noopener">Collette&rsquo;s sign-up page</a> in a few minutes.</p>
+    <p>Call <strong>Jana Keese</strong> &mdash; call <a href="tel:9036243359">(903) 624-3359</a> or email <a href="mailto:janakeese@gmail.com">janakeese@gmail.com</a> &mdash; and she will walk you through it (booking <strong>#1405255</strong>). Or sign up yourself on <a href="https://gateway.gocollette.com/GroupReservation/1405255/PersonalInformation?isNew=1" target="_blank" rel="noopener">Collette&rsquo;s sign-up page</a> in a few minutes.</p>
   </div></details>
   <details class="faq-item" name="pilgrimfaq"><summary>How physically demanding is the trip?</summary><div class="faq-a">
     <p>Collette rates this tour <strong>Activity Level 2 &mdash; Moderate</strong>: a balanced pace. Expect two to three miles of walking over the course of a day, two-hour leisurely walking tours of up to two miles with breaks, a variety of terrains (cobblestones, moderate hills), and two flights of stairs with ease. One or two days may cover three to four miles over uneven ground. The full description is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s tour page</a>.</p>
@@ -1049,14 +950,11 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
   <details class="faq-item" name="pilgrimfaq"><summary>What will we see and where will we pray?</summary><div class="faq-a">
     <p>We will worship at the revered <strong>basilicas of Fatima and Lourdes</strong>, explore the magnificent <strong>Cathedral of Burgos</strong>, and discover <strong>Barcelona</strong> &mdash; its Gothic Quarter and cathedral. Stops include Aljustrel and the Valinhos sites in Fatima and the <strong>Grotto of Massabielle</strong> in Lourdes, where Our Lady appeared to St. Bernadette. The complete day-by-day itinerary is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s site</a>.</p>
   </div></details>
-  <details class="faq-item" name="pilgrimfaq"><summary>Should I buy the travel protection plan?</summary><div class="faq-a">
-    <p>Collette offers an optional <strong>cancellation waiver and insurance for $549 per person</strong>, and recommends it. It safeguards your travel investment &mdash; trip cancellation and interruption, medical emergencies, and baggage protection &mdash; for the unexpected that can arise before or during a journey. Details are on the <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">pricing page</a>; the choice is yours.</p>
-  </div></details>
-  <details class="faq-item" name="pilgrimfaq"><summary>What should I know before we travel &mdash; passports, packing, flights?</summary><div class="faq-a">
+    <details class="faq-item" name="pilgrimfaq"><summary>What should I know before we travel &mdash; passports, packing, flights?</summary><div class="faq-a">
     <p>Collette maintains a <strong>Travel Tips</strong> section on the <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">tour page</a> covering what to know before you go. A valid passport will be needed for travel to Portugal, France, and Spain &mdash; check that yours is current well before April. And as the trip approaches, this page will grow with <strong>travel-preparation notes from Father Randall</strong> for our group.</p>
   </div></details>
   <details class="faq-item" name="pilgrimfaq"><summary>Who do I contact with questions?</summary><div class="faq-a">
-    <p>For booking and trip questions, contact <strong>Jana Keese</strong> &mdash; <a href="tel:9036243359">(903) 624-3359</a> or <a href="mailto:janakeese@gmail.com">janakeese@gmail.com</a>. For anything about the parish side of the journey, call the church office at <a href="tel:9038217511">903-821-7511</a>.</p>
+    <p><strong>Father Randall asks that anyone interested in the pilgrimage call Jana Keese</strong> for details and booking &mdash; <a href="tel:9036243359">(903) 624-3359</a> or <a href="mailto:janakeese@gmail.com">janakeese@gmail.com</a>. For anything about the parish side of the journey, call the church office at <a href="tel:9038217511">903-821-7511</a>.</p>
   </div></details>
 </div>
 <script>
