@@ -905,8 +905,6 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
   <h2>Possible Additional Visits</h2>
   <p>Many of our travelers are extending the trip: <strong>the day before departure</strong> with a tour to the Convent of Christ in Tomar, Almourol Castle, &Oacute;bidos, Nazar&eacute;, and the Monastery of Batalha in Portugal &mdash; and <strong>an extra day in Barcelona</strong> after the tour for Park G&uuml;ell, the markets, Barceloneta Beach, the Sagrada Fam&iacute;lia, and a rooftop sunset over the city. These add-ons are arranged through our group &mdash; ask <strong>Jana Keese</strong> for the details and current plans.</p>
 </div>
- })();
-</script>
 
 <div class="prose">
   <h2>What&rsquo;s Included</h2>
