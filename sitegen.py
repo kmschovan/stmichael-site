@@ -1915,6 +1915,12 @@ mass_body += """<p style="color:var(--muted);font-size:.86rem;margin-top:14px;">
     det.addEventListener("toggle", function () {
       if (!det.open) return;
       items.forEach(function (other) { if (other !== det) other.open = false; });
+      // Keep the opened section in view: browsers can jump the page when tall
+      // content expands — bring the section heading back to the top.
+      var r = det.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > window.innerHeight) {
+        det.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     });
   });
 })();
