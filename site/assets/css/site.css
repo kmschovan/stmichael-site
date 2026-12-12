@@ -526,9 +526,9 @@ details.faq-item[open] summary { border-bottom: 1px solid var(--line); }
 .rt-dot { position: absolute; width: 26px; height: 26px; border-radius: 50%; background: var(--gold); border: 3px solid #fff; box-shadow: 0 3px 12px rgba(20,50,79,.4); transform: translate(-50%, -50%); cursor: pointer; transition: transform .15s ease; z-index: 3; -webkit-tap-highlight-color: transparent; }
 .rt-dot::after { content: ''; position: absolute; inset: -7px; border-radius: 50%; border: 2px solid rgba(176,122,42,.45); animation: rt-pulse 2.2s ease-out infinite; }
 @keyframes rt-pulse { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
-.rt-dot.open, .rt-dot:focus { transform: translate(-50%, -50%) scale(1.25); }
+.rt-dot.open, .rt-dot:focus { transform: translate(-50%, -50%) scale(1.25); z-index: 40; }
 @media (hover: hover) {
-  .rt-dot:hover { transform: translate(-50%, -50%) scale(1.25); }
+  .rt-dot:hover { transform: translate(-50%, -50%) scale(1.25); z-index: 40; }
   .rt-dot:hover .rt-pop { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
   .rt-dot:hover .rt-pop.pop-left, .rt-dot:hover .rt-pop.pop-right { transform: translateY(0); }
 }
