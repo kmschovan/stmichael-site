@@ -939,7 +939,7 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
       <h4>Barcelona, Spain</h4><span class="rt-meta">2 nights &middot; Occidental 1929 Hotel</span>
       <p>The panoramic tour, the Gothic Quarter, and Barcelona Cathedral &mdash; our pilgrimage ends in one of Europe&rsquo;s most fascinating cities.</p></div>
   </button>
-  <span class="rt-night" style="left:72.5%;top:52.6%;">2 nights</span>
+  <span class="rt-night" style="left:76.2%;top:52.6%;">2 nights</span>
 </div>
 
 <script>
