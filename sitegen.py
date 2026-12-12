@@ -892,20 +892,6 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
   <p>Our ten days together: <strong>Fatima</strong>, Portugal&rsquo;s world-famous shrine and the village of the shepherd children; morning Mass on the <strong>Pilgrim&rsquo;s Road</strong> to <strong>Burgos</strong> and its great Gothic cathedral; through the Pyrenees to <strong>Lourdes</strong>, where Our Lady appeared to St. Bernadette at the Grotto of Massabielle; and <strong>Barcelona</strong>, its Gothic Quarter, cathedral, and the uplifting optional visit to Montserrat &mdash; with daily Mass and the candlelight processions at both shrines. The complete day-by-day itinerary is on <a href="https://groups.gocollette.com/en-US/link/1405255" target="_blank" rel="noopener">Collette&rsquo;s tour page</a>.</p>
 </div>
 
-<div class="pilg-gallery">
-  <figure><img src="assets/images/pilgrimage/fatima.jpg" alt="The Sanctuary of Our Lady of Fatima"><figcaption>Fatima, Portugal</figcaption></figure>
-  <figure><img src="assets/images/pilgrimage/burgos.jpg" alt="Burgos Cathedral, Spain"><figcaption>Cathedral of Burgos, Spain</figcaption></figure>
-  <figure><img src="assets/images/pilgrimage/lourdes.jpg" alt="Lourdes, France"><figcaption>Lourdes, France &mdash; the Grotto</figcaption></figure>
-  <figure><img src="assets/images/pilgrimage/montserrat.jpg" alt="The Abbey of Montserrat"><figcaption>Montserrat &mdash; optional excursion</figcaption></figure>
-  <figure><img src="assets/images/pilgrimage/bcn-cath.jpg" alt="Barcelona Cathedral"><figcaption>Barcelona Cathedral</figcaption></figure>
-  <figure><img src="assets/images/pilgrimage/columbus.jpg" alt="Columbus Monument, Barcelona"><figcaption>Columbus Monument &amp; Montju&iuml;c, Barcelona</figcaption></figure>
-</div>
-
-<div class="prose">
-  <h2>Possible Additional Visits</h2>
-  <p>Many of our travelers are extending the trip: <strong>the day before departure</strong> with a tour to the Convent of Christ in Tomar, Almourol Castle, &Oacute;bidos, Nazar&eacute;, and the Monastery of Batalha in Portugal &mdash; and <strong>an extra day in Barcelona</strong> after the tour for Park G&uuml;ell, the markets, Barceloneta Beach, the Sagrada Fam&iacute;lia, and a rooftop sunset over the city. These add-ons are arranged through our group &mdash; ask <strong>Jana Keese</strong> for the details and current plans.</p>
-</div>
-
 <div class="prose">
   <h2>Follow the Route</h2>
   <p>Explore our path across three countries &mdash; hover over a marker to see each stop (tap on a phone). Gold dots mark our <strong>overnight stays</strong>.</p>
@@ -980,6 +966,13 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
   });
 })();
 </script>
+
+<div class="prose">
+  <h2>Possible Additional Visits</h2>
+  <p>Many of our travelers are extending the trip: <strong>the day before departure</strong> with a tour to the Convent of Christ in Tomar, Almourol Castle, &Oacute;bidos, Nazar&eacute;, and the Monastery of Batalha in Portugal &mdash; and <strong>an extra day in Barcelona</strong> after the tour for Park G&uuml;ell, the markets, Barceloneta Beach, the Sagrada Fam&iacute;lia, and a rooftop sunset over the city. These add-ons are arranged through our group &mdash; ask <strong>Jana Keese</strong> for the details and current plans.</p>
+</div>
+
+
 
 <div class="prose">
   <h2>What&rsquo;s Included</h2>
