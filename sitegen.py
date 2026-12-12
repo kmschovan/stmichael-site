@@ -905,28 +905,28 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
       <h4>Lisbon, Portugal</h4><span class="rt-meta">Arrival &amp; departure city</span>
       <p>Our flights land and depart here, on the Atlantic coast. The group also explores this beautiful corner of Portugal before the pilgrimage begins.</p></div>
   </button>
-  <span class="rt-night" style="left:21.8%;top:65.8%;">Arrival</span>
+  <span class="rt-night" style="left:23.0%;top:65.8%;">Arrival</span>
 
   <button class="rt-dot" style="left:23.2%;top:61.4%;" aria-label="Fatima">
     <div class="rt-pop pop-left"><img src="assets/images/pilgrimage/fatima.jpg" alt="The Sanctuary of Our Lady of Fatima">
       <h4>Fatima &amp; Aljustrel</h4><span class="rt-meta">2 nights &middot; Hotel Estrela de Fatima</span>
       <p>Portugal&rsquo;s world-famous shrine, the village of the shepherd children, the Valinhos apparition sites &mdash; and the candlelight procession.</p></div>
   </button>
-  <span class="rt-night" style="left:25.2%;top:59.0%;">2 nights</span>
+  <span class="rt-night" style="left:26.4%;top:59.0%;">2 nights</span>
 
   <button class="rt-dot" style="left:46.5%;top:37.7%;" aria-label="Burgos">
     <div class="rt-pop"><img src="assets/images/pilgrimage/burgos.jpg" alt="Burgos Cathedral">
       <h4>Burgos, Spain</h4><span class="rt-meta">2 nights &middot; Abba Burgos Hotel</span>
       <p>Reached by morning Mass on the Pilgrim&rsquo;s Road. The medieval center and Burgos Cathedral &mdash; a UNESCO World Heritage Site and Spain&rsquo;s third largest.</p></div>
   </button>
-  <span class="rt-night" style="left:48.5%;top:35.3%;">2 nights</span>
+  <span class="rt-night" style="left:49.7%;top:35.3%;">2 nights</span>
 
   <button class="rt-dot" style="left:63.9%;top:31.2%;" aria-label="Lourdes">
     <div class="rt-pop pop-right"><img src="assets/images/pilgrimage/lourdes.jpg" alt="Lourdes, France">
       <h4>Lourdes, France</h4><span class="rt-meta">2 nights &middot; Hotel Mercure Imperial</span>
       <p>Through the Pyrenees to the Grotto of Massabielle, where Our Lady appeared to St. Bernadette. Morning Mass, Bernadette&rsquo;s footsteps, candlelight procession.</p></div>
   </button>
-  <span class="rt-night" style="left:65.9%;top:28.8%;">2 nights</span>
+  <span class="rt-night" style="left:67.1%;top:28.8%;">2 nights</span>
 
   <button class="rt-dot" style="left:69.2%;top:50.9%;" aria-label="Montserrat">
     <div class="rt-pop pop-right"><img src="assets/images/pilgrimage/montserrat.jpg" alt="The Abbey of Montserrat">
@@ -939,7 +939,7 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
       <h4>Barcelona, Spain</h4><span class="rt-meta">2 nights &middot; Occidental 1929 Hotel</span>
       <p>The panoramic tour, the Gothic Quarter, and Barcelona Cathedral &mdash; our pilgrimage ends in one of Europe&rsquo;s most fascinating cities.</p></div>
   </button>
-  <span class="rt-night" style="left:74.5%;top:43.6%;">2 nights</span>
+  <span class="rt-night" style="left:75.7%;top:43.6%;">2 nights</span>
 </div>
 
 <script>
