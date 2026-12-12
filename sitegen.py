@@ -900,14 +900,14 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
 <div class="rt-map">
   <img class="rt-base" src="assets/images/pilgrimage/route-map.jpg" alt="Pilgrimage route map: Lisbon &mdash; Fatima &mdash; Burgos &mdash; Lourdes &mdash; Barcelona">
 
-  <button class="rt-dot" style="left:19.8%;top:65.2%;" aria-label="Lisbon">
+  <button class="rt-dot" style="left:19.8%;top:63.7%;" aria-label="Lisbon">
     <div class="rt-pop pop-left"><img src="assets/images/pilgrimage/flight.jpg" alt="Overnight flight">
       <h4>Lisbon, Portugal</h4><span class="rt-meta">Arrival &amp; departure city</span>
       <p>Our flights land and depart here, on the Atlantic coast. The group also explores this beautiful corner of Portugal before the pilgrimage begins.</p></div>
   </button>
   <span class="rt-night" style="left:24.7%;top:65.8%;">Arrival</span>
 
-  <button class="rt-dot" style="left:23.2%;top:58.4%;" aria-label="Fatima">
+  <button class="rt-dot" style="left:23.2%;top:56.9%;" aria-label="Fatima">
     <div class="rt-pop pop-left"><img src="assets/images/pilgrimage/fatima.jpg" alt="The Sanctuary of Our Lady of Fatima">
       <h4>Fatima &amp; Aljustrel</h4><span class="rt-meta">2 nights &middot; Hotel Estrela de Fatima</span>
       <p>Portugal&rsquo;s world-famous shrine, the village of the shepherd children, the Valinhos apparition sites &mdash; and the candlelight procession.</p></div>
