@@ -83,7 +83,7 @@ FOOTER_COLS = [
 ]
 
 CHURCH = HARVEST["site"]
-CSS_VERSION = "20261121h"  # bump whenever site.css changes so browsers refetch
+CSS_VERSION = "20261121i"  # bump whenever site.css changes so browsers refetch
 ORDO_URL = "https://ordinariate.net/ordo"
 GIVING_WIX = "https://www.stmichaelsallangels.com/parishioner"
 
@@ -959,14 +959,23 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
 <script>
 (function () {
   var dots = document.querySelectorAll('.rt-dot');
+  function toggle(dot) {
+    var isOpen = dot.classList.contains('open');
+    dots.forEach(function (o) { o.classList.remove('open'); });
+    if (!isOpen) dot.classList.add('open');
+  }
+  /* Touch devices: open on the FIRST tap — prevent the synthesized hover cycle */
   dots.forEach(function (d) {
-    d.addEventListener('click', function (e) {
-      var isOpen = d.classList.contains('open');
-      dots.forEach(function (o) { o.classList.remove('open'); });
-      if (!isOpen) d.classList.add('open');
-    });
+    d.addEventListener('touchend', function (e) {
+      e.preventDefault();
+      toggle(d);
+    }, { passive: false });
+    d.addEventListener('click', function () { toggle(d); });
   });
   document.addEventListener('click', function (e) {
+    if (!e.target.closest('.rt-dot')) dots.forEach(function (d) { d.classList.remove('open'); });
+  });
+  document.addEventListener('touchend', function (e) {
     if (!e.target.closest('.rt-dot')) dots.forEach(function (d) { d.classList.remove('open'); });
   });
 })();

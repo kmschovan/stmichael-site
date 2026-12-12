@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="assets/images/crest-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=20261121h">
+<link rel="stylesheet" href="assets/css/site.css?v=20261121i">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Church","name":"Saint Michael & All Angels Catholic Church","url":"https://www.stmichaelsallangels.com/","telephone":"903-821-7511","address":{"@type":"PostalAddress","streetAddress":"101 E Texas St","addressLocality":"Denison","addressRegion":"TX","postalCode":"75020","addressCountry":"US"},"denomination":"Roman Catholic"}
 </script>
@@ -127,14 +127,23 @@
 <script>
 (function () {
   var dots = document.querySelectorAll('.rt-dot');
+  function toggle(dot) {
+    var isOpen = dot.classList.contains('open');
+    dots.forEach(function (o) { o.classList.remove('open'); });
+    if (!isOpen) dot.classList.add('open');
+  }
+  /* Touch devices: open on the FIRST tap — prevent the synthesized hover cycle */
   dots.forEach(function (d) {
-    d.addEventListener('click', function (e) {
-      var isOpen = d.classList.contains('open');
-      dots.forEach(function (o) { o.classList.remove('open'); });
-      if (!isOpen) d.classList.add('open');
-    });
+    d.addEventListener('touchend', function (e) {
+      e.preventDefault();
+      toggle(d);
+    }, { passive: false });
+    d.addEventListener('click', function () { toggle(d); });
   });
   document.addEventListener('click', function (e) {
+    if (!e.target.closest('.rt-dot')) dots.forEach(function (d) { d.classList.remove('open'); });
+  });
+  document.addEventListener('touchend', function (e) {
     if (!e.target.closest('.rt-dot')) dots.forEach(function (d) { d.classList.remove('open'); });
   });
 })();
