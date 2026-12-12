@@ -940,6 +940,14 @@ P("pilgrimage.html", "Pilgrimage with Father Randall",
       <p>The panoramic tour, the Gothic Quarter, and Barcelona Cathedral &mdash; our pilgrimage ends in one of Europe&rsquo;s most fascinating cities.</p></div>
   </button>
   <span class="rt-night" style="left:75.7%;top:43.6%;">2 nights</span>
+
+  <div style="border-top:1px solid var(--line);margin-top:8px;padding:9px 12px 4px;text-align:center;font-size:.8rem;color:var(--muted);">
+    Digging deeper at each stop? Explore on Google Maps:
+    <a href="https://www.google.com/maps/search/religious+sites+in+fatima+portugal" target="_blank" rel="noopener">Fatima</a> &middot;
+    <a href="https://www.google.com/maps/search/religious+sites+in+burgos+spain" target="_blank" rel="noopener">Burgos</a> &middot;
+    <a href="https://www.google.com/maps/search/religious+sites+in+lourdes+france" target="_blank" rel="noopener">Lourdes</a> &middot;
+    <a href="https://www.google.com/maps/search/religious+sites+in+barcelona+spain" target="_blank" rel="noopener">Barcelona</a>
+  </div>
 </div>
 
 <script>
